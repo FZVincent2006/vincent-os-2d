@@ -63,7 +63,7 @@ export const translations: Record<Language, TranslationTree> = {
                 greeting: "I'm Vincent Fang",
                 hustler:
                     "Hello, I'm Vincent Fang. I love experimenting with AI agents, exploring business models, and connecting talented people.",
-                role: "I'm an undergraduate majoring in Communication Engineering at the University of Science and Technology Beijing (USTB), where I enrolled in 2024. I'm currently interning at ZhenFund and running a brand called Talentry. If you have any questions or comments, feel free to reach out by email at",
+                role: "I'm an undergraduate majoring in Communication Engineering at the University of Science and Technology Beijing (USTB), where I enrolled in 2024. I've interned at LiberAI and ZhenFund and run a community called Talentry. If you have any questions or comments, feel free to reach out by email at",
                 goldPotTitle: 'First Pot of Gold',
                 goldPot1:
                     'Ever since I was a child, I have been curious about things outside the "rules". After the 2024 gaokao, when my family turned down my plan to travel to Tibet, I started looking for ways to earn money. Taking inspiration from New Oriental\'s education business model, I earned my first six-figure sum in half a month.',
@@ -79,9 +79,33 @@ export const translations: Record<Language, TranslationTree> = {
                 lifePlansContinued: 'To be continued...',
             },
             experience: {
+                liberAi: {
+                    title: 'LiberAI Internship',
+                    role: 'Data Operations Engineer & Central Operations Intern',
+                    date: 'Sep 2026 - Present',
+                    photoAlt: 'A LiberAI humanoid robot giving a thumbs-up',
+                    industryLabel: 'Embodied AI Industry Intelligence Platform —',
+                    industry:
+                        'Built a platform to track the embodied AI industry. Regularly collected public information on companies and technologies, organized it by company and technical approach, and brought it together in one dashboard for easy reference and comparison.',
+                    workflowLabel: 'AI Workflows and Internal Tools —',
+                    workflow:
+                        'Used Feishu automation to build a business development email workflow that summarizes emails and drafts suggested replies for the team to review. Also built a task distribution platform so the central operations team could assign work from a single place.',
+                    collectionLabel: 'Embodied AI Data Collection —',
+                    collection:
+                        'Worked with the model team to define data requirements and turn them into actionable collection tasks. Coordinated with third-party vendors and managed data collectors. Built a data hub and admin dashboard to manage and monitor collection operations data. Designed a performance plan for data collectors and built an automated payroll tool that reads quality-control results from the database, calculates each collector’s pass rate, and determines pay based on performance rules.',
+                },
                 internshipTitle: 'ZhenFund Internship',
                 internshipRole: 'Talent intern',
-                internshipDate: 'Jul 2026 - Present',
+                internshipDate: 'Jul 2026 - Sep 2026',
+                internshipResearchLabel: 'Talent Market Research —',
+                internshipResearch:
+                    'Used automated talent mapping for priority roles and industries to identify target companies, map organizational structures, and define key talent profiles. Built a candidate database and industry talent maps to inform recruiting strategy and candidate assessment.',
+                internshipSupportLabel: 'Portfolio Talent Support —',
+                internshipSupport:
+                    'Worked with ZhenFund portfolio companies on hiring needs and learned how organizational and recruiting needs vary across startup stages. Helped refer talent, match candidates to roles, and connect companies with relevant resources across the ecosystem.',
+                internshipAutomationLabel: 'AI Automation and Workflow Development —',
+                internshipAutomation:
+                    'Built plugins, AI skills, automated workflows, editors for Xiaohongshu and WeChat Official Accounts, and internal workbenches for VC and HR use cases. Integrated AI models into daily workflows to help the team process information and collaborate more efficiently.',
                 pageTitle: 'Talentry',
                 talentryRole: 'founder',
                 talentryDate: 'Mar 2026 - Present',
@@ -212,7 +236,7 @@ export const translations: Record<Language, TranslationTree> = {
                 greeting: '我是 Vincent Fang',
                 hustler:
                     '你好，我是 Vincent Fang。我热爱折腾 AI Agent、商业模式与人才链接。',
-                role: '我是北京科技大学 2024 级通信工程专业的本科生，目前在真格基金实习，同时运营着品牌 Talentry。如有任何问题或建议，欢迎通过邮件联系我：',
+                role: '我是北京科技大学 2024 级通信工程专业的本科生，在 LiberAI 和真格基金实习过，同时运营着社区 Talentry。如有任何问题或建议，欢迎通过邮件联系我：',
                 goldPotTitle: '第一桶金',
                 goldPot1:
                     '从小开始，我就对“规则”之外的事物充满好奇。2024 年高考结束，当我被家里拒绝前往西藏的旅行计划后，我开始寻找赚钱门道。于是从“新东方”模式入手，在半个月时间内赚到了人生第一个六位数。',
@@ -228,9 +252,33 @@ export const translations: Record<Language, TranslationTree> = {
                 lifePlansContinued: '待续...',
             },
             experience: {
+                liberAi: {
+                    title: 'LiberAI 实习',
+                    role: '数据运营工程师 & 中台实习生',
+                    date: '2026.09 - 至今',
+                    photoAlt: '竖起大拇指的 LiberAI 人形机器人',
+                    industryLabel: '具身行业信息平台：',
+                    industry:
+                        '搭建具身智能行业信息平台，长期收集公开渠道的公司与技术资料，按公司和技术路线归类，并通过统一看板集中展示，便于查阅和横向对比。',
+                    workflowLabel: 'AI 工作流与内部工具：',
+                    workflow:
+                        '用飞书自动化搭建 BD 邮件工作流，自动汇总邮件并生成回复建议，供业务同事审核使用。另搭建任务分发平台，将中台团队任务下发集中到同一入口。',
+                    collectionLabel: '具身数据采集体系：',
+                    collection:
+                        '与模型团队对齐采集需求，将需求拆解为可执行的采集任务，对接第三方供应商并管理采集员；搭建数据中心和后台看板，集中管理和查看采集运营数据；设计采集员绩效方案并开发自动算薪程序，从数据库读取质检结果，自动计算采集员通过率，并按绩效规则核算薪酬。',
+                },
                 internshipTitle: '真格基金实习',
                 internshipRole: 'Talent intern',
-                internshipDate: '2026.07 - 至今',
+                internshipDate: '2026.07 - 2026.09',
+                internshipResearchLabel: '人才市场研究：',
+                internshipResearch:
+                    '针对重点岗位及行业开展人才自动化 Mapping，梳理目标公司、组织架构及核心人才画像，沉淀候选人数据库与行业人才图谱，为招聘策略及人才判断提供支持。',
+                internshipSupportLabel: '生态人才支持：',
+                internshipSupport:
+                    '参与真格被投企业人才需求对接，理解不同阶段创业公司的组织与招聘需求，协助进行人才推荐、候选人匹配及相关生态资源连接。',
+                internshipAutomationLabel: 'AI 自动化与工作流建设：',
+                internshipAutomation:
+                    '围绕 VC、HR 等业务场景，开发插件、skills、自动化工作流、小红书&公众号编辑器及内部工作台，将模型能力嵌入日常业务流程，提升团队信息处理与协作效率。',
                 pageTitle: 'Talentry',
                 talentryRole: 'founder',
                 talentryDate: '2026.03 - 至今',

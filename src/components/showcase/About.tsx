@@ -1,7 +1,6 @@
 import React from 'react';
 import eShan from '../../assets/pictures/珠峰.jpg';
 import namCo from '../../assets/pictures/纳木错.jpg';
-import n1 from '../../assets/pictures/N1.png';
 import ResumeDownload from './ResumeDownload';
 import { useLanguage } from '../../i18n/LanguageProvider';
 
@@ -53,15 +52,6 @@ const About: React.FC<AboutProps> = (props) => {
                 <br />
                 <p>{t('showcase.about.aiCode1')}</p>
                 <br />
-                <figure style={styles.photoFigure}>
-                    <img src={n1} style={styles.photoThumb} alt="N1" />
-                    <figcaption style={styles.photoCaption}>
-                        <sub>
-                            <b>Figure 3:</b> N1
-                        </sub>
-                    </figcaption>
-                </figure>
-                <br />
                 <h3>{t('showcase.about.lookingForwardTitle')}</h3>
                 <br />
                 <p>{t('showcase.about.lookingForward')}</p>
@@ -86,19 +76,6 @@ const styles: StyleSheetCSS = {
     image: {
         height: 'auto',
         width: '100%',
-    },
-    photoFigure: {
-        width: '100%',
-        margin: 0,
-    },
-    photoThumb: {
-        width: '100%',
-        height: 'auto',
-        borderRadius: 8,
-    },
-    photoCaption: {
-        textAlign: 'center',
-        marginTop: 6,
     },
 };
 

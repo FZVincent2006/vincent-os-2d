@@ -1,4 +1,6 @@
 import React from 'react';
+import liberAiRobot from '../../assets/pictures/liberai-robot.jpg';
+import liberAiWatermark from '../../assets/pictures/liberai-watermark.png';
 import zhenfundInternship from '../../assets/pictures/zhenfund-internship.jpeg';
 import talentry from '../../assets/pictures/Talentry.jpg';
 import talentryGathering from '../../assets/pictures/talentry-gathering.jpg';
@@ -22,6 +24,68 @@ const Experience: React.FC<ExperienceProps> = (props) => {
             <div style={styles.headerContainer}>
                 <div style={styles.header}>
                     <div style={styles.headerRow}>
+                        <h1>{t('showcase.experience.liberAi.title')}</h1>
+                    </div>
+                    <div style={{ ...styles.headerRow, columnGap: 16 }}>
+                        <h3>{t('showcase.experience.liberAi.role')}</h3>
+                        <b>
+                            <p style={{ whiteSpace: 'nowrap' }}>
+                                {t('showcase.experience.liberAi.date')}
+                            </p>
+                        </b>
+                    </div>
+                </div>
+            </div>
+            <div className="text-block">
+                <ul>
+                    <li>
+                        <p>
+                            <strong>
+                                {t('showcase.experience.liberAi.industryLabel')}
+                            </strong>{' '}
+                            {t('showcase.experience.liberAi.industry')}
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <strong>
+                                {t('showcase.experience.liberAi.workflowLabel')}
+                            </strong>{' '}
+                            {t('showcase.experience.liberAi.workflow')}
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <strong>
+                                {t('showcase.experience.liberAi.collectionLabel')}
+                            </strong>{' '}
+                            {t('showcase.experience.liberAi.collection')}
+                        </p>
+                    </li>
+                </ul>
+                <div style={styles.indent}>
+                    <div style={{ ...styles.talentryImage, ...styles.liberAiPhotoFrame }}>
+                        <img
+                            src={liberAiRobot}
+                            alt={t('showcase.experience.liberAi.photoAlt')}
+                            width={816}
+                            height={810}
+                            style={styles.liberAiPhoto}
+                        />
+                        <span
+                            aria-hidden="true"
+                            style={{
+                                ...styles.liberAiWatermark,
+                                backgroundImage: `url(${liberAiWatermark})`,
+                            }}
+                        />
+                    </div>
+                </div>
+            </div>
+
+            <div style={styles.headerContainer}>
+                <div style={styles.header}>
+                    <div style={styles.headerRow}>
                         <h1>{t('showcase.experience.internshipTitle')}</h1>
                     </div>
                     <div style={styles.headerRow}>
@@ -32,12 +96,34 @@ const Experience: React.FC<ExperienceProps> = (props) => {
                     </div>
                 </div>
             </div>
-            <div className="text-block" style={styles.indent}>
-                <img
-                    src={zhenfundInternship}
-                    style={styles.talentryImage}
-                    alt="ZhenFund internship gathering"
-                />
+            <div className="text-block">
+                <ul>
+                    <li>
+                        <p>
+                            <strong>{t('showcase.experience.internshipResearchLabel')}</strong>{' '}
+                            {t('showcase.experience.internshipResearch')}
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <strong>{t('showcase.experience.internshipSupportLabel')}</strong>{' '}
+                            {t('showcase.experience.internshipSupport')}
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <strong>{t('showcase.experience.internshipAutomationLabel')}</strong>{' '}
+                            {t('showcase.experience.internshipAutomation')}
+                        </p>
+                    </li>
+                </ul>
+                <div style={styles.indent}>
+                    <img
+                        src={zhenfundInternship}
+                        style={styles.talentryImage}
+                        alt="ZhenFund internship gathering"
+                    />
+                </div>
             </div>
 
             <div style={styles.headerContainer}>
@@ -236,6 +322,29 @@ const styles: StyleSheetCSS = {
         width: '100%',
         maxWidth: 560,
         marginTop: 12,
+    },
+    liberAiPhotoFrame: {
+        position: 'relative',
+        isolation: 'isolate',
+    },
+    liberAiPhoto: {
+        width: '100%',
+        height: 'auto',
+        filter: 'brightness(1.13)',
+    },
+    liberAiWatermark: {
+        position: 'absolute',
+        top: '4%',
+        right: '4%',
+        width: '15%',
+        aspectRatio: '1.2',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat',
+        // The supplied mark is centered within a square with wide margins.
+        backgroundSize: '260%',
+        mixBlendMode: 'multiply',
+        opacity: 0.65,
+        pointerEvents: 'none',
     },
     hackathonImageRow: {
         display: 'flex',
