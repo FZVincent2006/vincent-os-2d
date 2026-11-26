@@ -145,9 +145,15 @@ export const translations: Record<Language, TranslationTree> = {
                 musicSubtitle: 'VENTURES',
                 softwarePageTitle: 'Software',
                 softwarePageSubtitle: 'Projects',
-                softwarePageIntro: 'No signature work yet (does this website count?).',
-                softwareThoughts:
-                    'I like thinking about how to embed AI into workflows, with the goal of making them completely hands-free.',
+                productivityToolsTitle: 'Productivity Tools',
+                talentSignalEditorTitle: 'Talent Signal Longform Editor',
+                talentSignalEditorDescription:
+                    'Format Xiaohongshu posts in one click and design their covers.',
+                talentSignalEditorPreview: 'Talent Signal editor with writing and preview panels',
+                recruitingAssistantTitle: 'Recruiting JD Assistant',
+                recruitingAssistantDescription:
+                    'Fill out job description forms on recruiting platforms in one click. The assistant also collects recruiting emails and forwards them through a Feishu bot.',
+                recruitingAssistantPreview: 'Recruiting JD Assistant with platform options and job description fields',
             },
             music: {
                 pageTitle: 'Music Odyssey',
@@ -317,9 +323,14 @@ export const translations: Record<Language, TranslationTree> = {
                 musicSubtitle: '创业',
                 softwarePageTitle: '软件',
                 softwarePageSubtitle: '项目',
-                softwarePageIntro: '还没代表作（这个网站算吗）',
-                softwareThoughts:
-                    '喜欢思考如何把 AI 嵌入工作流中，目标是完全解放双手。',
+                productivityToolsTitle: '提效工具',
+                talentSignalEditorTitle: 'Talent Signal 长图文编辑器',
+                talentSignalEditorDescription: '一键排版小红书图文，并完成封面设计。',
+                talentSignalEditorPreview: 'Talent Signal 长图文编辑器的正文编辑和预览界面',
+                recruitingAssistantTitle: '招聘 JD 发布助手',
+                recruitingAssistantDescription:
+                    '一键填写招聘平台的 JD 表单，还能收集招聘邮件，并通过飞书机器人推送。',
+                recruitingAssistantPreview: '招聘 JD 发布助手的平台选项和职位描述表单',
             },
             music: {
                 pageTitle: '音乐旅程',
