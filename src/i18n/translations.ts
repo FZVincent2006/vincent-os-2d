@@ -57,6 +57,8 @@ export const translations: Record<Language, TranslationTree> = {
             resume: {
                 prompt: 'Looking for my resume?',
                 download: 'Click to download my resume',
+                preview: 'Resume preview',
+                downloadPdf: 'Download PDF',
             },
             about: {
                 welcome: 'Welcome',
@@ -236,6 +238,8 @@ export const translations: Record<Language, TranslationTree> = {
             resume: {
                 prompt: '想看我的简历吗？',
                 download: '点击下载简历',
+                preview: '简历预览',
+                downloadPdf: '下载 PDF',
             },
             about: {
                 welcome: '欢迎',

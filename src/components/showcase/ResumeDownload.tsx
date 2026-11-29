@@ -1,6 +1,5 @@
 import React from 'react';
 import printer from '../../assets/resume/printer.gif';
-import Resume from '../../assets/resume/fz.pdf';
 import { useLanguage } from '../../i18n/LanguageProvider';
 
 export interface ResumeDownloadProps {
@@ -15,7 +14,7 @@ const ResumeDownload: React.FC<ResumeDownloadProps> = ({ altText }) => {
             <img style={styles.resumePrinter} alt="" src={printer} />
             <div style={styles.resumeContainerText}>
                 <h3>{altText || t('showcase.resume.prompt')}</h3>
-                <a rel="noreferrer" target="_blank" href={Resume}>
+                <a rel="noreferrer" target="_blank" href="/resume">
                     <p>{t('showcase.resume.download')}</p>
                 </a>
             </div>
